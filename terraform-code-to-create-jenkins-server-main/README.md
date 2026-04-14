@@ -167,6 +167,7 @@ echo 'export PATH=$PATH:$HOME/bin' >> /home/ec2-user/.bashrc
 Add:
 
 sleep 30
+```
 ---
 👨‍💻 Author
 

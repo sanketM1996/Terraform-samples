@@ -76,6 +76,7 @@ The `scripts/` folder contains example scripts. Review them before running to en
 
 The provided `.gitignore` excludes local Terraform state and runtime files.
 ```
+---
 👨‍💻 Author
 
 sanket Mahajan 🚀
