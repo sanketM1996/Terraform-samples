@@ -1,0 +1,11 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+.terraform.lock.hcl
+*.log
+*.env
+# Ignore local shell script outputs and temp files
+*.tmp
+*~
+.DS_Store
